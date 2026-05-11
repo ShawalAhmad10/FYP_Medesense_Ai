@@ -108,7 +108,7 @@ function Navbar() {
       {/* ── Right CTAs ── */}
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
         <Link
-          to="/login"
+          to="/select-role"
           style={{
             fontFamily: 'var(--font-body)', fontWeight: 500,
             fontSize: '0.9rem', color: 'var(--gray-600)',
@@ -120,7 +120,7 @@ function Navbar() {
           </motion.span>
         </Link>
 
-        <Link to="/register" style={{ textDecoration: 'none' }}>
+        <Link to="/select-role" style={{ textDecoration: 'none' }}>
           <motion.button
             data-hoverable
             whileHover={{
